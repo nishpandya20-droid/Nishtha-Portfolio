@@ -1,4 +1,4 @@
-# Nishtha Pandya — Brand & Visual Communication Designer Portfolio
+# Nishtha Pandya - Brand & Visual Communication Designer Portfolio
 
 A responsive, animated portfolio website crafted for **Nishtha Pandya** (Brand & Visual Communication Designer with Computer Science roots).
 
@@ -56,6 +56,9 @@ Transformed from a 44-slide Canva presentation into a modern, fluid web experien
     - Persistent theme toggle stored in `localStorage`.
 
 ---
+## 🚀 How to Run
+
+https://nishtha-portfolio-8hcu.onrender.com/
 
 ## 🚀 How to Run Locally
 
