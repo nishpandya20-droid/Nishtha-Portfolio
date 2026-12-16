@@ -1,91 +1,120 @@
-# Nishtha Pandya - Brand & Visual Communication Designer Portfolio
+# Nishtha Pandya | Brand & Visual Communication Designer
 
-A responsive, animated portfolio website crafted for **Nishtha Pandya** (Brand & Visual Communication Designer with Computer Science roots).
+A creative portfolio showcasing my work in **Graphic Design, Brand Identity, Visual Communication, and UI/UX Design**, built with a focus on aesthetics, storytelling, and meaningful digital experiences.
 
-Transformed from a 44-slide Canva presentation into a modern, fluid web experience with micro-animations, filterable project galleries, interactive case study breakdowns, dark/light themes, and an embedded 44-slide Canva deck presentation player.
-
----
-
-## 🌟 Highlights & Key Features
-
-1. **Editorial Aesthetic & Color Palette**:
-   - Signature **Dusty Rose** (`#bf9390`), Deep Sage (`#3D5240`), Warm Ivory (`#FAF7F2`), and Coffee Brown (`#5C4033`).
-   - Editorial Typography featuring **Cormorant Garamond** (Serif), **Poppins** (Sans-serif), and **Caveat / Brittany** (Handwritten accents).
-
-2. **Full Responsive Website Layout**:
-   - Replaced fixed 16:9 slide presentation format with responsive grid & flexbox sections tailored for phones, tablets, laptops, and ultra-wide screens.
-
-3. **8 Filterable Project Categories**:
-   - `01. All Works`
-   - `02. Video & Motion`
-   - `03. Community Design`
-   - `04. Logos & Marks`
-   - `05. Campus & Events`
-   - `06. Brand Identity`
-   - `07. UI / UX Design`
-   - `08. Print Media`
-
-4. **Interactive Lightbox Modal**:
-   - Fullscreen zoom view for high-resolution project slides.
-   - Prev/Next slide navigation with keyboard arrow shortcuts (`←` / `→` / `Esc`).
-   - Slide index counter and project details.
-
-5. **Featured Deep-Dive Case Study: ASTER Café & Coffee**:
-   - Brand overview & target audience.
-   - 1-Click "Copy Hex" color palette swatches (`#3D5240`, `#FAF7F2`, `#BF9390`, `#5C4033`).
-   - Typographic hierarchy breakdown and packaging mockup gallery.
-
-6. **Interactive 44-Slide Canva Presentation Deck Player**:
-   - Embedded sequential slide viewer with autoplay timer, pause, fullscreen, and slide selector.
-   - 44-slide thumbnail carousel for fast slide jumping.
-   - Direct button link to Nishtha's original Canva live presentation.
-
-7. **Collaborator Endorsements & Testimonials**:
-   - 8 genuine peer and founder reviews (CoLab Nation, Elite Coders, College Magazine, GDG, IIT Bombay NEC).
-
-8. **Direct Contact System**:
-   - 1-click clipboard copy for email (`pnishtha29@gmail.com`) and phone (`+91-8290448447`).
-   - Direct contact form with client-side validation and mailto launcher.
-   - Links to GitHub (`github.com/nishpandya20-droid`) and LinkedIn.
-
-9. **Performance Optimization**:
-   - Dual-tier media pipeline: 96% lighter WebP thumbnails for instant initial render + original 1920x1080 PNG assets on demand.
-   - Zero framework dependencies — vanilla HTML5, CSS3, and ES6 JavaScript.
-
-10. **Dark Mode & Light Mode**:
-    - Persistent theme toggle stored in `localStorage`.
-
----
-## 🚀 How to Run
-
-https://nishtha-portfolio-8hcu.onrender.com/
-
-## 🚀 How to Run Locally
-
-### Option 1: Double Click
-Simply double-click `index.html` in your file explorer to open it in any modern browser!
-
-### Option 2: Local HTTP Server (Recommended)
-Open a terminal in this folder and run:
-```bash
-# Python 3
-python -m http.server 8080
-```
-Then visit `http://localhost:8080/` in your browser.
+🌐 **Live Portfolio:** [Visit My Portfolio](https://nishtha-portfolio-8hcu.onrender.com/)
 
 ---
 
-## 🌐 Free 1-Click Deployment
+## About the Project
 
-### GitHub Pages:
-1. Push this folder to a GitHub repository (e.g. `username/portfolio`).
-2. Go to **Settings > Pages**.
-3. Under **Branch**, select `main` / `root` and click **Save**.
-4. Your website is live in seconds at `https://<username>.github.io/<repo>`!
+This project is my personal graphic design and visual communication portfolio, developed to showcase my creative work, design approach, professional experience, and skills through a dedicated website.
 
-### Netlify / Vercel:
-Drag and drop this entire folder into [Netlify Drop](https://app.netlify.com/drop) or deploy via Vercel with zero configuration required.
+Designed with a refined editorial aesthetic, the portfolio brings together a curated collection of branding, visual design, social media creatives, event graphics, and UI/UX explorations. It features an interactive project gallery, detailed case studies, subtle animations, and a responsive layout to provide a smooth and engaging experience across devices.
+
+The website reflects my creative identity while presenting my work and experience in a structured, accessible, and professional way.
+
+## Design Philosophy
+
+The visual direction is inspired by editorial design, minimalism, and warm, sophisticated aesthetics.
+
+**Colour Palette**
+- Dusty Rose — `#BF9390`
+- Deep Sage — `#3D5240`
+- Warm Ivory — `#FAF7F2`
+- Coffee Brown — `#5C4033`
+
+**Typography**
+- Cormorant Garamond – Editorial headings
+- Poppins – Clean, modern body text
+- Caveat / Brittany – Handwritten accents
+
+## Key Features
+
+### 1. Responsive Design
+- Adaptable layouts for mobile, tablet, laptop, and desktop screens.
+- Flexible grid and layout systems.
+- Consistent visual experience across screen sizes.
+
+### 2. Interactive Project Gallery
+- Eight filterable creative categories:
+  - All Works
+  - Video & Motion
+  - Community Design
+  - Logos & Marks
+  - Campus & Events
+  - Brand Identity
+  - UI/UX Design
+  - Print Media
+- Interactive project previews and fullscreen viewing.
+
+### 3. Interactive Lightbox
+- Fullscreen project viewing.
+- Previous and next navigation.
+- Keyboard controls for convenient browsing.
+- Project details and slide counter.
+
+### 4. Featured Brand Identity Case Study – ASTER Café & Coffee
+- Brand overview and target audience.
+- Colour palette exploration with copyable HEX codes.
+- Typography and visual identity breakdown.
+- Packaging and branding mockups.
+
+### 5. Canva Presentation Viewer
+- Embedded 44-slide presentation viewer.
+- Autoplay and pause functionality.
+- Fullscreen viewing.
+- Interactive slide navigation and thumbnail carousel.
+- Direct access to the original Canva presentation.
+
+### 6. Testimonials & Collaborations
+- Eight peer and founder endorsements.
+- Contributions and collaborations across creative communities and organisations.
+
+### 7. Contact & Professional Links
+- Direct email and phone contact.
+- Contact form with client-side validation.
+- GitHub and LinkedIn integration.
+- Quick-copy contact information.
+
+### 8. Dark & Light Themes
+- Interactive theme switching.
+- Persistent theme preference using browser local storage.
+
+### 9. Performance Optimisation
+- Optimised WebP thumbnails for faster loading.
+- High-resolution assets loaded when required.
+- Lightweight implementation without framework dependencies.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling, layouts and animations |
+| JavaScript (ES6) | Interactivity and functionality |
+| WebP / PNG | Visual assets and media |
+| Canva | Creative design and presentation |
+
+**Architecture:** Vanilla HTML, CSS and JavaScript.
+
+## Deployment
+
+The portfolio is deployed and hosted on **Render**.
+
+🌐 **Live Website:** [https://nishtha-portfolio-8hcu.onrender.com/](https://nishtha-portfolio-8hcu.onrender.com/)
+
+## Connect With Me
+
+I'm interested in opportunities involving graphic design, brand identity, visual communication, and creative digital experiences.
+
+- **Portfolio:** [Visit Website](https://nishtha-portfolio-8hcu.onrender.com/)
+- **GitHub:** [nishpandya20-droid](https://github.com/nishpandya20-droid)
+- **LinkedIn:** [Nishtha Pandya](https://www.linkedin.com/in/nishtha-pandya-820a7a33a/)
+- **Email:** pnishtha29@gmail.com
 
 ---
 
 © 2026 Nishtha Pandya. All rights reserved.
+
+*Designed with creativity, attention to detail, and a passion for visual storytelling.*
